@@ -236,7 +236,7 @@ body.scrolling main img,body.scrolling .gwrap{cursor:none}
       var meta='<div class="meta specs">'+(w.yearOnly?w.year:w.year+', '+w.pages+' '+t.pages+', '+w.fmt+(w.order?'':', '+t.soldout))+(SPECS[w.id]?'<br>'+SPECS[w.id][lang].join('<br>'):'')+'</div>';
       html='<h2>'+title+'</h2>'+desc+
            (im?'<button type="button" class="cover"><img src="'+(w.coverImg||im[w.cover||0]).src+'" alt="'+(w.coverImg||im[w.cover||0]).alt[lang]+'"><span class="cv">'+t.view+' ('+im.length+') →</span></button>':'')+'<div class="gwrap'+(im?' closed':'')+'"><div class="grid" role="region" tabindex="0" aria-label="'+title+'">'+first+extra+'</div><button type="button" class="arr l" aria-label="←"><svg viewBox="0 0 36 16"><path d="M35 8H1M8 1L1 8l7 7"/></svg></button><button type="button" class="arr r" aria-label="→"><svg viewBox="0 0 36 16"><path d="M1 8h34M28 1l7 7-7 7"/></svg></button></div>'+
-           (w.video?'<p class="links"><button type="button" class="vlink">'+t.vid+' ▶</button></p>':'')+meta+(w.order?'<a class="order" target="_blank" rel="noopener" href="mailto:aitziber@puntu.eus?subject='+encodeURIComponent(title)+'">'+t.order+'</a>':'');
+           (w.video?'<p class="links"><button type="button" class="vlink">'+t.vid+' ▶</button></p>':'')+meta+(w.order?'<a class="order" target="_blank" rel="noopener" href="mailto:aorkolaga@gmail.com?subject='+encodeURIComponent(title)+'">'+t.order+'</a>':'');
     }
     el.innerHTML=html;
     var pt=h==="inicio"?"":h==="bio"?t.bio:h==="contacto"?t.contact:t.titles[views.indexOf(h)-3];
@@ -277,7 +277,7 @@ body.scrolling main img,body.scrolling .gwrap{cursor:none}
   document.getElementById("content").addEventListener("click",function(e){var m=e.target.closest("a.mail");if(m){try{navigator.clipboard.writeText("aorkolaga@gmail.com").then(function(){var o="aorkolaga@gmail.com";m.textContent=o+" · "+COPIED[lang];clearTimeout(m._t);m._t=setTimeout(function(){m.textContent=o;},3000);},function(){});}catch(err){}return;}
     var a=e.target.closest("a.order");if(!a)return;
     var orig=a.getAttribute("data-label")||a.textContent;a.setAttribute("data-label",orig);
-    try{navigator.clipboard.writeText("aitziber@puntu.eus").then(function(){a.textContent="aitziber@puntu.eus · "+COPIED[lang];clearTimeout(a._t);a._t=setTimeout(function(){a.textContent=orig;},3000);},function(){});}catch(err){}
+    try{navigator.clipboard.writeText("aorkolaga@gmail.com").then(function(){a.textContent="aorkolaga@gmail.com · "+COPIED[lang];clearTimeout(a._t);a._t=setTimeout(function(){a.textContent=orig;},3000);},function(){});}catch(err){}
   });
   var vlb=document.getElementById("vlb"),vlbV=document.getElementById("vlbV");
   function closeV(){vlb.classList.remove("open");document.body.style.overflow="";try{vlbV.pause();}catch(x){}vlbV.removeAttribute("src");vlbV.load();}
