@@ -316,6 +316,7 @@ h3.shopcat{font:inherit;font-size:1.25rem;font-weight:400;color:inherit;margin:4
     var b=e.target.closest("button");if(!b)return;
     lang=b.getAttribute("data-lang");
     try{localStorage.setItem("lang",lang);}catch(err){}
+    try{if(window.goatcounter&&window.goatcounter.count){window.goatcounter.count({path:"idioma-"+lang,title:"Idioma: "+lang.toUpperCase(),event:true});}}catch(err){}
     route(false);
   });
   var lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg"),set=[],cur=0,last=null;
